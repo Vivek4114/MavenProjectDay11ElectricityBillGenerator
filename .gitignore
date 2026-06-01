@@ -1,0 +1,10 @@
+﻿*.class
+target/
+bin/
+.settings/
+.classpath
+.project
+.mvn/
+*.log
+.DS_Store
+Thumbs.db
